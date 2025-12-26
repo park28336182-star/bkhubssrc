@@ -1040,7 +1040,7 @@ local function createDesyncIndicator()
         Size = UDim2.new(0, 35, 0, 35),
         Position = UDim2.new(0, 12, 0.5, -17.5),
         BackgroundTransparency = 1,
-        Text = "BK's",
+        Text = "Banana's",
         TextColor3 = Color3.fromRGB(220, 120, 255),
         TextSize = 22,
         Font = Enum.Font.GothamBold,
